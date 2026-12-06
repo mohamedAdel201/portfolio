@@ -1,0 +1,72 @@
+/* table of content */
+/* 
+----------------------
+1- left section 
+2- right section
+---------------------
+*/
+
+/*
+ 1- left section
+*/
+
+.hero{
+    margin-top: 2rem;
+}
+.hero .left-section{
+    flex: 1;
+}
+.hero .parent-avatar{
+    align-items: end;
+    gap: 0.6rem;
+}
+.hero .avatar{
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    border: 1px solid darkorange;
+    padding:1px;
+    box-shadow: 2px 2px 4px rgba(149, 148, 148, 0.733) inset;
+}
+.hero .icon-verified{
+    color: var(--blue);
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+.hero .left-section h2.title{
+    font-size: 2.85rem;
+    line-height:3.3rem;
+    margin: 24px 0;
+    color: var(--title);
+}
+.hero .left-section p.subtitle{
+    color: var(--subtitle);
+    font-size: 0.9rem;
+    line-height: 1.6rem;
+    margin-bottom: 32px;
+}
+.hero .left-section div.icons{
+    gap: 1.5rem;
+   font-size: 1.3rem;
+
+}
+.hero .left-section div.icons .icon{
+    color: var(--subtitle);
+
+}   
+.hero .left-section div.icons .icon:hover{
+    font-size: 1.4rem;
+    color: var(--icon-hover);
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+/* 
+  2-right section -> animation
+*/
+@media(max-width:767px){
+    .hero .right-section{
+        display: none;
+    }
+}

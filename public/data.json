@@ -1,0 +1,31 @@
+{
+    "projects":[
+        {
+            "categurey":"React",
+            "title":"React Project",
+            "imgPath":"/Adel.png",
+            "description":"sit amet consectetur adipisicing elit. Asperiores, aliquam quos? Veniam deserunt error fugiat fuga reiciendis?"
+        },
+        {   "categurey":"Html",
+            "title":"Html Project",
+            "imgPath":"/landing.png",
+            "description":"sit amet consectetur adipisicing elit. Asperiores, aliquam quos? Veniam deserunt error fugiat fuga reiciendis?"
+        },
+        {   "categurey":"Html",
+            "title":"html2 Project",
+            "imgPath":"./O9IY1C0.jpg",
+            "description":"sit amet consectetur adipisicing elit. Asperiores, aliquam quos? Veniam deserunt error fugiat fuga reiciendis?"
+        },
+        {    "categurey":"css",
+            "title":"css Project",
+            "imgPath":"/p2.png",
+            "description":"sit amet consectetur adipisicing elit. Asperiores, aliquam quos? Veniam deserunt error fugiat fuga reiciendis?"
+        },
+        {
+            "categurey":"js",
+            "title":"js Project",
+            "imgPath":"/Adel.png",
+            "description":"sit amet consectetur adipisicing elit. Asperiores, aliquam quos? Veniam deserunt error fugiat fuga reiciendis?"
+        }
+    ]
+}
